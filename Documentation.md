@@ -1,0 +1,1 @@
+Welcome to the ShapeConnector Docs. Check out the docs for how everything is run and generated, and learn how to run the game locally.
